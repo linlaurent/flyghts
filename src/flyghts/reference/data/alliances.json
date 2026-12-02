@@ -54,8 +54,30 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "1999-02-01",
-"to_date": null,
+"to_date": "2020-04-01",
 "icao": "LOF"
+}
+],
+"OH": [
+{
+"iata": "OH",
+"name": "PSA Airlines",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2014-03-31",
+"to_date": null,
+"icao": "COM"
+}
+],
+"PT": [
+{
+"iata": "PT",
+"name": "Piedmont Airlines",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2014-03-31",
+"to_date": null,
+"icao": "CCI"
 }
 ],
 "US": [
@@ -65,7 +87,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2014-04-01",
-"to_date": null,
+"to_date": "2015-10-17",
 "icao": "USA"
 },
 {
@@ -100,6 +122,16 @@
 "icao": "CBF"
 }
 ],
+"A0": [
+{
+"iata": "A0",
+"name": "BA EuroFlyer",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2022-03-29",
+"to_date": null
+}
+],
 "MN": [
 {
 "iata": "MN",
@@ -107,7 +139,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "1999-02-01",
-"to_date": null,
+"to_date": "2022-05-31",
 "icao": "CAW"
 }
 ],
@@ -151,7 +183,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-11-01",
-"to_date": null,
+"to_date": "2020-10-20",
 "icao": "HDA"
 }
 ],
@@ -213,7 +245,7 @@
 "XM": [
 {
 "iata": "XM",
-"name": "Zimex Aviation",
+"name": "J-Air",
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
@@ -229,6 +261,15 @@
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
 "to_date": "2014-09-30",
+"icao": "JEX"
+},
+{
+"iata": "JC",
+"name": "Japan Air Commuter",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2020-10-25",
+"to_date": null,
 "icao": "JEX"
 }
 ],
@@ -250,7 +291,7 @@
 "alliance": "oneworld",
 "alliance_type": "member",
 "from_date": "2000-06-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LAN"
 }
 ],
@@ -261,7 +302,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "DSM"
 }
 ],
@@ -272,7 +313,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2013-10-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "ARE"
 }
 ],
@@ -283,7 +324,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LNE"
 }
 ],
@@ -294,7 +335,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2000-06-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LXP"
 }
 ],
@@ -305,7 +346,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2000-06-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LPE"
 }
 ],
@@ -316,7 +357,7 @@
 "alliance": "oneworld",
 "alliance_type": "member",
 "from_date": "2014-04-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "TAM"
 },
 {
@@ -369,7 +410,7 @@
 "alliance": "oneworld",
 "alliance_type": "member",
 "from_date": "2010-11-15",
-"to_date": null,
+"to_date": "2022-04-18",
 "icao": "SBI"
 }
 ],
@@ -380,7 +421,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2008-12-01",
-"to_date": null,
+"to_date": "2019-12-31",
 "icao": "GLP"
 }
 ],
@@ -471,6 +512,88 @@
 "icao": "QXE"
 }
 ],
+"FJ": [
+{
+"iata": "FJ",
+"name": "Fiji Airways",
+"alliance": "oneworld",
+"alliance_type": "member",
+"from_date": "2025-04-01",
+"to_date": null,
+"icao": "FJI"
+}
+],
+"WY": [
+{
+"iata": "WY",
+"name": "Oman Air",
+"alliance": "oneworld",
+"alliance_type": "member",
+"from_date": "2025-06-30",
+"to_date": null,
+"icao": "OMA"
+}
+],
+"HA": [
+{
+"iata": "HA",
+"name": "Hawaiian Airlines",
+"alliance": "oneworld",
+"alliance_type": "member",
+"from_date": "2026-04-23",
+"to_date": null,
+"icao": "HAL"
+}
+],
+"AZ": [
+{
+"iata": "AZ",
+"name": "ITA Airways",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2021-10-29",
+"to_date": "2025-04-30",
+"icao": "AZA"
+},
+{
+"iata": "AZ",
+"name": "Alitalia",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2001-07-27",
+"to_date": "2021-10-15",
+"icao": "AZA"
+},
+{
+"iata": "AZ",
+"name": "ITA Airways",
+"alliance": "star_alliance",
+"alliance_type": "member",
+"from_date": "2026-04-01",
+"to_date": null,
+"icao": "AZA"
+}
+],
+"KQ": [
+{
+"iata": "KQ",
+"name": "Kenya Airways",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2010-06-22",
+"to_date": null,
+"icao": "KQA"
+},
+{
+"iata": "KQ",
+"name": "Kenya Airways",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2007-09-04",
+"to_date": "2010-06-21",
+"icao": "KQA"
+}
+],
 "SU": [
 {
 "iata": "SU",
@@ -478,7 +601,7 @@
 "alliance": "skyteam",
 "alliance_type": "member",
 "from_date": "2006-04-14",
-"to_date": null,
+"to_date": "2022-04-27",
 "icao": "AFL"
 }
 ],
@@ -489,7 +612,7 @@
 "alliance": "skyteam",
 "alliance_type": "affiliate",
 "from_date": "2006-04-14",
-"to_date": null,
+"to_date": "2016-03-26",
 "icao": "DNV"
 }
 ],
@@ -511,7 +634,7 @@
 "alliance": "skyteam",
 "alliance_type": "affiliate",
 "from_date": "2012-08-29",
-"to_date": null,
+"to_date": "2020-11-30",
 "icao": "AUT"
 }
 ],
@@ -603,17 +726,6 @@
 "icao": "RAE"
 }
 ],
-"AZ": [
-{
-"iata": "AZ",
-"name": "ITA Airways",
-"alliance": "skyteam",
-"alliance_type": "member",
-"from_date": "2001-07-27",
-"to_date": null,
-"icao": "AZA"
-}
-],
 "CT": [
 {
 "iata": "CT",
@@ -621,7 +733,7 @@
 "alliance": "skyteam",
 "alliance_type": "affiliate",
 "from_date": "2006-06-01",
-"to_date": null,
+"to_date": "2021-10-15",
 "icao": "CAT"
 }
 ],
@@ -707,7 +819,7 @@
 "alliance": "skyteam",
 "alliance_type": "member",
 "from_date": "2001-03-25",
-"to_date": null,
+"to_date": "2024-10-25",
 "icao": "CSA"
 }
 ],
@@ -720,17 +832,6 @@
 "from_date": "2000-06-22",
 "to_date": null,
 "icao": "DAL"
-}
-],
-"KQ": [
-{
-"iata": "KQ",
-"name": "Kenya Airways",
-"alliance": "skyteam",
-"alliance_type": "member",
-"from_date": "2007-09-04",
-"to_date": null,
-"icao": "KQA"
 }
 ],
 "KL": [
@@ -843,13 +944,33 @@
 "icao": "VIR"
 }
 ],
+"SK": [
+{
+"iata": "SK",
+"name": "Scandinavian Airlines",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2024-09-01",
+"to_date": null,
+"icao": "SAS"
+},
+{
+"iata": "SK",
+"name": "Scandinavian Airlines",
+"alliance": "star_alliance",
+"alliance_type": "member",
+"from_date": "1997-05-01",
+"to_date": "2024-08-31",
+"icao": "SAS"
+}
+],
 "A3": [
 {
 "iata": "A3",
 "name": "Aegean Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2010-06-01",
+"from_date": "2010-06-30",
 "to_date": null,
 "icao": "AEE"
 }
@@ -887,17 +1008,6 @@
 "icao": "AIC"
 }
 ],
-"IX": [
-{
-"iata": "IX",
-"name": "Air India Express",
-"alliance": "star_alliance",
-"alliance_type": "affiliate",
-"from_date": "2014-07-11",
-"to_date": null,
-"icao": "AXB"
-}
-],
 "9I": [
 {
 "iata": "9I",
@@ -926,7 +1036,7 @@
 "name": "EVA Air",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2013-06-01",
+"from_date": "2013-06-18",
 "to_date": null,
 "icao": "EVA"
 }
@@ -937,7 +1047,7 @@
 "name": "Air China",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2007-12-01",
+"from_date": "2007-12-12",
 "to_date": null,
 "icao": "CCA"
 }
@@ -949,7 +1059,7 @@
 "alliance": "star_alliance",
 "alliance_type": "affiliate",
 "from_date": "1999-05-01",
-"to_date": null,
+"to_date": "2026-04-30",
 "icao": "CLH"
 }
 ],
@@ -970,7 +1080,7 @@
 "name": "Ethiopian Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2011-12-01",
+"from_date": "2011-12-13",
 "to_date": null,
 "icao": "ETH"
 }
@@ -980,7 +1090,7 @@
 "iata": "HO",
 "name": "Juneyao Airlines",
 "alliance": "star_alliance",
-"alliance_type": "affiliate",
+"alliance_type": "member",
 "from_date": "2017-05-23",
 "to_date": null,
 "icao": "DJA"
@@ -1025,9 +1135,20 @@
 "name": "Lufthansa",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "1999-05-01",
+"from_date": "1997-05-14",
 "to_date": null,
 "icao": "DLH"
+}
+],
+"VL": [
+{
+"iata": "VL",
+"name": "Lufthansa City Airlines GmbH",
+"alliance": "star_alliance",
+"alliance_type": "affiliate",
+"from_date": "2025-09-09",
+"to_date": null,
+"icao": "VIM"
 }
 ],
 "LO": [
@@ -1058,7 +1179,7 @@
 "name": "EgyptAir",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2008-06-01",
+"from_date": "2008-07-11",
 "to_date": null,
 "icao": "MSR"
 }
@@ -1069,7 +1190,7 @@
 "name": "All Nippon Airways",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "1999-10-01",
+"from_date": "1999-10-15",
 "to_date": null,
 "icao": "ANA"
 }
@@ -1135,20 +1256,9 @@
 "name": "South African Airways",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2006-04-01",
+"from_date": "2006-04-10",
 "to_date": null,
 "icao": "SAA"
-}
-],
-"SK": [
-{
-"iata": "SK",
-"name": "Scandinavian Airlines",
-"alliance": "star_alliance",
-"alliance_type": "member",
-"from_date": "1997-05-01",
-"to_date": null,
-"icao": "SAS"
 }
 ],
 "SN": [
@@ -1157,7 +1267,7 @@
 "name": "Brussels Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2009-12-01",
+"from_date": "2009-12-09",
 "to_date": null,
 "icao": "DAT"
 }
@@ -1190,7 +1300,7 @@
 "name": "Thai Airways",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "1997-05-01",
+"from_date": "1997-05-14",
 "to_date": null,
 "icao": "THA"
 }
@@ -1234,20 +1344,9 @@
 "name": "Shenzhen Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2012-11-01",
+"from_date": "2012-11-29",
 "to_date": null,
 "icao": "CSZ"
-}
-],
-"4Y": [
-{
-"iata": "4Y",
-"name": "Discover Airlines",
-"alliance": "star_alliance",
-"alliance_type": "member",
-"from_date": "2021-07-24",
-"to_date": null,
-"icao": "RBU"
 }
 ]
 },
@@ -1303,8 +1402,30 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "1999-02-01",
-"to_date": null,
+"to_date": "2020-04-01",
 "icao": "LOF"
+}
+],
+"COM": [
+{
+"iata": "OH",
+"name": "PSA Airlines",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2014-03-31",
+"to_date": null,
+"icao": "COM"
+}
+],
+"CCI": [
+{
+"iata": "PT",
+"name": "Piedmont Airlines",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2014-03-31",
+"to_date": null,
+"icao": "CCI"
 }
 ],
 "USA": [
@@ -1314,7 +1435,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2014-04-01",
-"to_date": null,
+"to_date": "2015-10-17",
 "icao": "USA"
 },
 {
@@ -1356,7 +1477,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "1999-02-01",
-"to_date": null,
+"to_date": "2022-05-31",
 "icao": "CAW"
 }
 ],
@@ -1400,7 +1521,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-11-01",
-"to_date": null,
+"to_date": "2020-10-20",
 "icao": "HDA"
 }
 ],
@@ -1462,7 +1583,7 @@
 "SMX": [
 {
 "iata": "XM",
-"name": "Zimex Aviation",
+"name": "J-Air",
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
@@ -1478,6 +1599,15 @@
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
 "to_date": "2014-09-30",
+"icao": "JEX"
+},
+{
+"iata": "JC",
+"name": "Japan Air Commuter",
+"alliance": "oneworld",
+"alliance_type": "affiliate",
+"from_date": "2020-10-25",
+"to_date": null,
 "icao": "JEX"
 }
 ],
@@ -1499,7 +1629,7 @@
 "alliance": "oneworld",
 "alliance_type": "member",
 "from_date": "2000-06-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LAN"
 }
 ],
@@ -1510,7 +1640,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "DSM"
 }
 ],
@@ -1521,7 +1651,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2013-10-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "ARE"
 }
 ],
@@ -1532,7 +1662,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2007-04-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LNE"
 }
 ],
@@ -1543,7 +1673,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2000-06-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LXP"
 }
 ],
@@ -1554,7 +1684,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2000-06-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "LPE"
 }
 ],
@@ -1565,7 +1695,7 @@
 "alliance": "oneworld",
 "alliance_type": "member",
 "from_date": "2014-04-01",
-"to_date": null,
+"to_date": "2020-04-30",
 "icao": "TAM"
 },
 {
@@ -1618,7 +1748,7 @@
 "alliance": "oneworld",
 "alliance_type": "member",
 "from_date": "2010-11-15",
-"to_date": null,
+"to_date": "2022-04-18",
 "icao": "SBI"
 }
 ],
@@ -1629,7 +1759,7 @@
 "alliance": "oneworld",
 "alliance_type": "affiliate",
 "from_date": "2008-12-01",
-"to_date": null,
+"to_date": "2019-12-31",
 "icao": "GLP"
 }
 ],
@@ -1710,6 +1840,88 @@
 "icao": "QXE"
 }
 ],
+"FJI": [
+{
+"iata": "FJ",
+"name": "Fiji Airways",
+"alliance": "oneworld",
+"alliance_type": "member",
+"from_date": "2025-04-01",
+"to_date": null,
+"icao": "FJI"
+}
+],
+"OMA": [
+{
+"iata": "WY",
+"name": "Oman Air",
+"alliance": "oneworld",
+"alliance_type": "member",
+"from_date": "2025-06-30",
+"to_date": null,
+"icao": "OMA"
+}
+],
+"HAL": [
+{
+"iata": "HA",
+"name": "Hawaiian Airlines",
+"alliance": "oneworld",
+"alliance_type": "member",
+"from_date": "2026-04-23",
+"to_date": null,
+"icao": "HAL"
+}
+],
+"AZA": [
+{
+"iata": "AZ",
+"name": "ITA Airways",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2021-10-29",
+"to_date": "2025-04-30",
+"icao": "AZA"
+},
+{
+"iata": "AZ",
+"name": "Alitalia",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2001-07-27",
+"to_date": "2021-10-15",
+"icao": "AZA"
+},
+{
+"iata": "AZ",
+"name": "ITA Airways",
+"alliance": "star_alliance",
+"alliance_type": "member",
+"from_date": "2026-04-01",
+"to_date": null,
+"icao": "AZA"
+}
+],
+"KQA": [
+{
+"iata": "KQ",
+"name": "Kenya Airways",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2010-06-22",
+"to_date": null,
+"icao": "KQA"
+},
+{
+"iata": "KQ",
+"name": "Kenya Airways",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2007-09-04",
+"to_date": "2010-06-21",
+"icao": "KQA"
+}
+],
 "AFL": [
 {
 "iata": "SU",
@@ -1717,7 +1929,7 @@
 "alliance": "skyteam",
 "alliance_type": "member",
 "from_date": "2006-04-14",
-"to_date": null,
+"to_date": "2022-04-27",
 "icao": "AFL"
 }
 ],
@@ -1728,7 +1940,7 @@
 "alliance": "skyteam",
 "alliance_type": "affiliate",
 "from_date": "2006-04-14",
-"to_date": null,
+"to_date": "2016-03-26",
 "icao": "DNV"
 }
 ],
@@ -1750,7 +1962,7 @@
 "alliance": "skyteam",
 "alliance_type": "affiliate",
 "from_date": "2012-08-29",
-"to_date": null,
+"to_date": "2020-11-30",
 "icao": "AUT"
 }
 ],
@@ -1842,17 +2054,6 @@
 "icao": "RAE"
 }
 ],
-"AZA": [
-{
-"iata": "AZ",
-"name": "ITA Airways",
-"alliance": "skyteam",
-"alliance_type": "member",
-"from_date": "2001-07-27",
-"to_date": null,
-"icao": "AZA"
-}
-],
 "CAT": [
 {
 "iata": "CT",
@@ -1860,7 +2061,7 @@
 "alliance": "skyteam",
 "alliance_type": "affiliate",
 "from_date": "2006-06-01",
-"to_date": null,
+"to_date": "2021-10-15",
 "icao": "CAT"
 }
 ],
@@ -1946,7 +2147,7 @@
 "alliance": "skyteam",
 "alliance_type": "member",
 "from_date": "2001-03-25",
-"to_date": null,
+"to_date": "2024-10-25",
 "icao": "CSA"
 }
 ],
@@ -1959,17 +2160,6 @@
 "from_date": "2000-06-22",
 "to_date": null,
 "icao": "DAL"
-}
-],
-"KQA": [
-{
-"iata": "KQ",
-"name": "Kenya Airways",
-"alliance": "skyteam",
-"alliance_type": "member",
-"from_date": "2007-09-04",
-"to_date": null,
-"icao": "KQA"
 }
 ],
 "KLM": [
@@ -2082,13 +2272,33 @@
 "icao": "VIR"
 }
 ],
+"SAS": [
+{
+"iata": "SK",
+"name": "Scandinavian Airlines",
+"alliance": "skyteam",
+"alliance_type": "member",
+"from_date": "2024-09-01",
+"to_date": null,
+"icao": "SAS"
+},
+{
+"iata": "SK",
+"name": "Scandinavian Airlines",
+"alliance": "star_alliance",
+"alliance_type": "member",
+"from_date": "1997-05-01",
+"to_date": "2024-08-31",
+"icao": "SAS"
+}
+],
 "AEE": [
 {
 "iata": "A3",
 "name": "Aegean Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2010-06-01",
+"from_date": "2010-06-30",
 "to_date": null,
 "icao": "AEE"
 }
@@ -2126,17 +2336,6 @@
 "icao": "AIC"
 }
 ],
-"AXB": [
-{
-"iata": "IX",
-"name": "Air India Express",
-"alliance": "star_alliance",
-"alliance_type": "affiliate",
-"from_date": "2014-07-11",
-"to_date": null,
-"icao": "AXB"
-}
-],
 "TKY": [
 {
 "iata": "9I",
@@ -2165,7 +2364,7 @@
 "name": "EVA Air",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2013-06-01",
+"from_date": "2013-06-18",
 "to_date": null,
 "icao": "EVA"
 }
@@ -2176,7 +2375,7 @@
 "name": "Air China",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2007-12-01",
+"from_date": "2007-12-12",
 "to_date": null,
 "icao": "CCA"
 }
@@ -2188,7 +2387,7 @@
 "alliance": "star_alliance",
 "alliance_type": "affiliate",
 "from_date": "1999-05-01",
-"to_date": null,
+"to_date": "2026-04-30",
 "icao": "CLH"
 }
 ],
@@ -2209,7 +2408,7 @@
 "name": "Ethiopian Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2011-12-01",
+"from_date": "2011-12-13",
 "to_date": null,
 "icao": "ETH"
 }
@@ -2219,7 +2418,7 @@
 "iata": "HO",
 "name": "Juneyao Airlines",
 "alliance": "star_alliance",
-"alliance_type": "affiliate",
+"alliance_type": "member",
 "from_date": "2017-05-23",
 "to_date": null,
 "icao": "DJA"
@@ -2264,9 +2463,20 @@
 "name": "Lufthansa",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "1999-05-01",
+"from_date": "1997-05-14",
 "to_date": null,
 "icao": "DLH"
+}
+],
+"VIM": [
+{
+"iata": "VL",
+"name": "Lufthansa City Airlines GmbH",
+"alliance": "star_alliance",
+"alliance_type": "affiliate",
+"from_date": "2025-09-09",
+"to_date": null,
+"icao": "VIM"
 }
 ],
 "LOT": [
@@ -2297,7 +2507,7 @@
 "name": "EgyptAir",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2008-06-01",
+"from_date": "2008-07-11",
 "to_date": null,
 "icao": "MSR"
 }
@@ -2308,7 +2518,7 @@
 "name": "All Nippon Airways",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "1999-10-01",
+"from_date": "1999-10-15",
 "to_date": null,
 "icao": "ANA"
 }
@@ -2374,20 +2584,9 @@
 "name": "South African Airways",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2006-04-01",
+"from_date": "2006-04-10",
 "to_date": null,
 "icao": "SAA"
-}
-],
-"SAS": [
-{
-"iata": "SK",
-"name": "Scandinavian Airlines",
-"alliance": "star_alliance",
-"alliance_type": "member",
-"from_date": "1997-05-01",
-"to_date": null,
-"icao": "SAS"
 }
 ],
 "DAT": [
@@ -2396,7 +2595,7 @@
 "name": "Brussels Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2009-12-01",
+"from_date": "2009-12-09",
 "to_date": null,
 "icao": "DAT"
 }
@@ -2429,7 +2628,7 @@
 "name": "Thai Airways",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "1997-05-01",
+"from_date": "1997-05-14",
 "to_date": null,
 "icao": "THA"
 }
@@ -2473,20 +2672,9 @@
 "name": "Shenzhen Airlines",
 "alliance": "star_alliance",
 "alliance_type": "member",
-"from_date": "2012-11-01",
+"from_date": "2012-11-29",
 "to_date": null,
 "icao": "CSZ"
-}
-],
-"RBU": [
-{
-"iata": "4Y",
-"name": "Discover Airlines",
-"alliance": "star_alliance",
-"alliance_type": "member",
-"from_date": "2021-07-24",
-"to_date": null,
-"icao": "RBU"
 }
 ]
 }
